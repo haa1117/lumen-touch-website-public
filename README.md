@@ -4,7 +4,7 @@
 
 # Lumen Touch Website
 
-**The product site for Lumen Touch, with an on-page effect preview, legal pages and a contact form.**
+**The product website we created for Lumen Touch, with an on-page effect preview, legal pages and a contact form.**
 
 **Web**<br/>
 React · TypeScript · Supabase
@@ -31,7 +31,7 @@ React · TypeScript · Supabase
 
 | | |
 |---|---|
-| **What it is** | Product website for an Android app |
+| **What it is** | Product website for an Android app, created by us |
 | **Platform** | Web, responsive |
 | **Pages** | Landing, privacy, terms |
 

@@ -2,7 +2,7 @@
 
 ## Context
 
-The app needed a public home for product information and required legal pages.
+We created the Lumen Touch website as the app's public home for product information and legal pages.
 
 ## Goal
 

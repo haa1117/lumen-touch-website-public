@@ -2,7 +2,7 @@
 
 The product site for Lumen Touch, with an on-page effect preview, legal pages and a contact form.
 
-The app needed a public home for product information and required legal pages.
+We created the Lumen Touch website as the app's public home for product information and legal pages.
 
 ## Who it is for
 
